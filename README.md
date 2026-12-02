@@ -131,12 +131,12 @@ More on my portfolio → **[sreejithc.me](https://sreejithc.me/)**
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=0xsreejith&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00FFB3&icon_color=00FFB3&text_color=C9D1D9"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xsreejith&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00FFB3&text_color=C9D1D9"/>
+<!-- <img width="49%" src="https://github-readme-stats.vercel.app/api?username=0xsreejith&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00FFB3&icon_color=00FFB3&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xsreejith&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00FFB3&text_color=C9D1D9"/> -->
 
 <img width="100%" src="https://streak-stats.demolab.com/?user=0xsreejith&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00FFB3&fire=00FFB3&currStreakLabel=00FFB3&sideLabels=00FFB3"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=0xsreejith&bg_color=0D1117&color=00FFB3&line=00FFB3&point=FFFFFF&hide_border=true&area=true&area_color=00FFB320"/>
+<!-- <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=0xsreejith&bg_color=0D1117&color=00FFB3&line=00FFB3&point=FFFFFF&hide_border=true&area=true&area_color=00FFB320"/> -->
 
 </div>
 
